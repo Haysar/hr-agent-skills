@@ -11,13 +11,16 @@ Feedback is valuable, but must never reveal or imply discrimination. Not legal a
 - Sexual orientation, gender identity
 - "Culture fit" as the only reason (too vague, often a proxy). Use specific, observable behaviours instead.
 
+## Every rejection gets a reason
+At every stage, including CV screening. A requirement-based reason is both more respectful and legally safer than a vague one, because it documents a job-related decision.
+
 ## Safe feedback is
 - Tied to a requirement stated in the job ad or the interview scorecard
 - Based on what the candidate said or did in the process
 - Actionable ("more concrete examples of stakeholder management at C-level")
 
 ## Country notes
-- **Germany (AGG):** candidates can claim compensation within 2 months if a rejection suggests discrimination. Keep written reasons strictly job-related; offering detailed feedback by phone is common practice.
+- **Germany (AGG):** candidates can claim compensation within 2 months if a rejection suggests discrimination. A short written reason is fine if it is strictly tied to a stated job requirement (see rejection-reasons.md). Keep the wording factual and avoid speculating about the person.
 - **Austria (GlBG):** similar protection; keep written reasons job-related.
 - **Switzerland:** Gender Equality Act (GlG) protects against gender discrimination in hiring; general personality protection applies. Data used for the rejection must be handled under revDSG; don't keep data in a talent pool without consent.
 

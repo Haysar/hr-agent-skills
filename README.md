@@ -13,7 +13,7 @@ Every skill is **locale-aware**: it checks the country and language first and ap
 | Skill | What it does | Status |
 |---|---|---|
 | [candidate-experience-audit](skills/candidate-experience-audit) | Scores your hiring process from the candidate's view, returns the top 3 fixes | ✅ v0.1 |
-| [candidate-communication](skills/candidate-communication) | Confirmations, invitations, rejections with real feedback, offers | ✅ v0.1 |
+| [candidate-communication](skills/candidate-communication) | Confirmations, invitations, offers, and rejections with a real reason at every stage | ✅ v0.1 |
 | [job-ad-writer](skills/job-ad-writer) | Honest, inclusive, legally compliant job ads | ✅ v0.1 |
 | structured-interview-kit | Questions, scorecards and rubrics for structured interviews | 🔜 |
 | recruiting-privacy-check | GDPR / revDSG check for your application process | 🔜 |

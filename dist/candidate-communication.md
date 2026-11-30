@@ -9,7 +9,7 @@ How to use:
 - Any other chatbot: paste this file at the start of the conversation.
 -->
 
-> When to use: "Writes candidate-facing messages for every stage of the hiring process: application confirmation, interview invitation, status update, delay notice, rejection (before or after interviews, with real feedback), offer, and withdrawal. Use when a recruiter, hiring manager or HR person needs to write to an applicant or candidate, wants to improve their rejection or email templates, or needs to tell a candidate bad news without damaging the employer brand."
+> When to use: "Writes candidate-facing messages for every stage of the hiring process: application confirmation, interview invitation, status update, delay notice, rejection (always with a real, specific reason, at every stage), offer, and withdrawal. Use when a recruiter, hiring manager or HR person needs to write to an applicant or candidate, wants to improve their rejection or email templates, or needs to tell a candidate bad news without damaging the employer brand."
 
 > Note: files referenced as `references/<file>.md` are included at the end of this document under the same name.
 
@@ -30,12 +30,26 @@ Determine the message type and gather only what is needed:
 | Confirmation | Role, next steps, realistic timeline, contact person |
 | Interview invitation | Date/time options, format, duration, interviewers with roles, how to prepare, what to bring |
 | Status update / delay | Honest reason (in general terms), new timeline |
-| Rejection before interview | Role, one genuine sentence of thanks |
-| Rejection after interview | Role, interview stages completed, 1–2 concrete reasons the candidate can act on |
+| Rejection (any stage) | Role, stage reached, **what is relevant** in the profile, **what is missing** for this role. See Step 1b |
 | Offer | Components, deadline that respects the candidate, contact for questions |
 | Withdrawal (role closed / put on hold) | What happened, whether they stay in consideration (with consent) |
 
 If key facts are missing (date, names), use clear placeholders like `[DATE]` rather than inventing them.
+
+## Step 1b: Rejection reason (mandatory for every rejection)
+
+Every candidate gets a real reason, at every stage, including CV screening. "We decided to move forward with other candidates" alone is never acceptable.
+
+Before writing any rejection, always ask the user these two questions (unless already answered):
+
+1. **What is genuinely relevant in this profile?** (e.g. industry, a skill, a type of company, a project)
+2. **What is missing for this role?** It must be a requirement of the job, ideally from the job ad or scorecard (e.g. people leadership, a technology, a language level, a certain depth of experience)
+
+Never invent either answer and never fall back to a generic reason. If the user doesn't know, say the rejection can't be written honestly yet and suggest checking the CV against the job ad's must-haves.
+
+Then turn the answers into a 1–2 sentence reason using `references/rejection-reasons.md`: appreciation for the relevant part, then the true gap, tied to this role and this point in time. High level is fine; vague is not.
+
+For several candidates at once (e.g. a list from screening), ask the two questions per candidate in one table and return one reason line per candidate.
 
 ## Step 2: Write
 
@@ -49,7 +63,7 @@ Principles:
 
 ## Step 3: Legal safety check (rejections)
 
-Before returning a rejection, check `references/rejection-guardrails.md`. Feedback must relate to job-relevant skills and observable behaviour only.
+Before returning a rejection, check `references/rejection-guardrails.md`. The gap must be a job requirement; the appreciation must be true. Never mention protected characteristics, even positively.
 
 ## Output
 
@@ -132,15 +146,62 @@ Feedback is valuable, but must never reveal or imply discrimination. Not legal a
 - Sexual orientation, gender identity
 - "Culture fit" as the only reason (too vague, often a proxy). Use specific, observable behaviours instead.
 
+## Every rejection gets a reason
+At every stage, including CV screening. A requirement-based reason is both more respectful and legally safer than a vague one, because it documents a job-related decision.
+
 ## Safe feedback is
 - Tied to a requirement stated in the job ad or the interview scorecard
 - Based on what the candidate said or did in the process
 - Actionable ("more concrete examples of stakeholder management at C-level")
 
 ## Country notes
-- **Germany (AGG):** candidates can claim compensation within 2 months if a rejection suggests discrimination. Keep written reasons strictly job-related; offering detailed feedback by phone is common practice.
+- **Germany (AGG):** candidates can claim compensation within 2 months if a rejection suggests discrimination. A short written reason is fine if it is strictly tied to a stated job requirement (see rejection-reasons.md). Keep the wording factual and avoid speculating about the person.
 - **Austria (GlBG):** similar protection; keep written reasons job-related.
 - **Switzerland:** Gender Equality Act (GlG) protects against gender discrimination in hiring; general personality protection applies. Data used for the rejection must be handled under revDSG; don't keep data in a talent pool without consent.
 
 ## Talent pool
 Only offer "we'll keep your profile" if it's true, and ask for consent with a retention period.
+
+---
+
+# references/rejection-reasons.md
+
+# Rejection reasons: the "relevant + gap" pattern
+
+Every rejection contains one or two sentences built from two parts:
+
+1. **Appreciation:** something genuinely relevant in the profile
+2. **Gap:** the job requirement that is missing, at the level needed, for this role, at this time
+
+"At this time" and "for this role" matter: the reason is about fit with a specific role now, not a verdict on the person. "On your resume" (screening) or "in our conversations" (after interviews) makes clear what the decision is based on.
+
+## English patterns
+
+Screening (CV only):
+- Whilst we appreciate your industry experience in {relevant}, this role requires {requirement}, which your resume doesn't yet show to the extent needed to be successful in the role at this time.
+- Your background in {relevant} is clearly relevant to us. For this position, however, we need {requirement}, and we couldn't see this in your application to the level the role requires.
+
+After interviews:
+- We were impressed by {relevant}. Where we saw a gap was {requirement}: in our conversations it didn't come through at the depth this role needs right now.
+- Your {relevant} stood out in the {interview name}. The deciding factor was {requirement}, which this role requires from day one.
+
+Several close candidates:
+- Your {relevant} made this a close decision. In the end we chose a candidate with more {requirement}, which is central to this role.
+
+## German patterns (Germany/Austria; Switzerland: replace "ß" with "ss")
+
+Screening:
+- Ihre Erfahrung in {relevant} bringt für uns klar Relevantes mit. Für diese Rolle benötigen wir jedoch {requirement}, was aus Ihren Unterlagen derzeit noch nicht im erforderlichen Umfang hervorgeht.
+- Wir schätzen Ihren Hintergrund in {relevant}. Entscheidend für diese Position ist allerdings {requirement}, und das ist in Ihrem Profil aktuell noch nicht in der nötigen Tiefe ersichtlich.
+
+After interviews:
+- Überzeugt haben uns Ihre {relevant}. Die Lücke sehen wir bei {requirement}: Das ist in unseren Gesprächen nicht in der Tiefe sichtbar geworden, die diese Rolle aktuell verlangt.
+
+## Quality check for every reason line
+- [ ] The relevant part is specific and true (not "your impressive profile")
+- [ ] The gap is a requirement of the job, ideally named in the job ad or scorecard
+- [ ] Says what the decision is based on (resume / conversations)
+- [ ] Tied to this role and this point in time
+- [ ] Max 2 sentences, no em-dashes
+- [ ] No protected characteristics, no "culture fit", no "overqualified"
+- [ ] Language and spelling match the locale
