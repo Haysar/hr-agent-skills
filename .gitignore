@@ -1,2 +1,6 @@
 __pycache__/
 .DS_Store
+
+# Company profiles created by internal-comms-expert on first run (company-specific, never commit)
+skills/*/references/company-profile.md
+company-profile.md

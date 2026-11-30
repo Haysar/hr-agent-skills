@@ -24,6 +24,7 @@ Every skill is **locale-aware**: it checks the country and language first and ap
 | structured-interview-kit | Questions, scorecards and rubrics for structured interviews | 🔜 |
 | recruiting-privacy-check | GDPR / revDSG check for your application process | 🔜 |
 | [employment-reference](skills/employment-reference) | Decode and draft German, Swiss and Austrian employment references (Arbeitszeugnis), with built-in legal checklist | ✅ v0.1 |
+| [internal-comms-expert](skills/internal-comms-expert) | Drafts and stress-tests internal comms against 9 employee personas and your own company values (asks for values, vision and mission on first use) | ✅ v0.1 |
 
 ### For candidates
 
