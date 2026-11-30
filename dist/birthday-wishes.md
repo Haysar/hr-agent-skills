@@ -49,6 +49,8 @@ If the user wants to keep the setup for later, save it using `references/company
 
 Follow the five-beat arc and the style guide in `references/message-style.md`: celebration opening, appreciation, character, a tailored wish, warm send-off. Target 150 to 250 words, 5 to 10 emojis.
 
+Then run the natural writing check in `references/natural-writing.md` on the draft and fix every hit before returning it. The message must sound like a colleague wrote it, not a chatbot.
+
 ## Step 3: Birthday GIF (optional)
 
 Offer a personalised animated GIF to post alongside the message. If the environment can run Python, use `scripts/create_birthday_gif.py` (see `references/gif.md`). Otherwise, skip the GIF and say so in one line.
@@ -212,7 +214,7 @@ Go beyond the role.
 
 ### 4. A wish or inspirational moment
 - A tailored wish for the year ahead (growth, balance, adventure)
-- Optionally a short quote that connects to their qualities
+- Optionally a short quote that connects to their qualities. Use a real, attributed quote or none; don't invent wise-sounding sayings
 - Avoid clichés. Frame around growth and the journey ahead, never age milestones.
 
 ### 5. Closing: the send-off
@@ -240,7 +242,7 @@ The names, roles and details below are fictional.
 >
 > Your help-centre rewrite this spring cut repeat tickets noticeably, and the whole team felt it. You saw a problem nobody owned and simply fixed it.
 >
-> Beyond the queue, you're the one who remembers everyone's coffee order and starts the Friday playlist. Small things, big difference ✨
+> Beyond the queue, you're the one who remembers everyone's coffee order and starts the Friday playlist, and the office is noticeably quieter on the days you're out ✨
 >
 > Here's to a year with more of the conversations you love and fewer of the ones about passwords. Enjoy every minute of today! 🎂
 > [SENDER]
@@ -268,3 +270,41 @@ The names, roles and details below are fictional.
 >
 > Keep asking "but why?". It's your superpower. Enjoy your day and the cake! 🎂❤️
 > [SENDER]
+
+---
+
+# references/natural-writing.md
+
+# Natural writing check
+
+Run this check on every draft before returning it. A birthday message should read like a colleague wrote it, not like a template or a chatbot. Fix every hit, then re-read once.
+
+Adapted for birthday messages from the "Humanizer" skill by blader (https://github.com/blader/humanizer, MIT License), which builds on Wikipedia's "Signs of AI writing" guide. Wording and selection are our own; some Humanizer rules are deliberately left out because emojis and an optional short quote are part of this format.
+
+## 1. Say it, don't stage it
+- No contrast framing: "It's not just X, it's Y", "That's not luck, that's craft", "More than a colleague, a friend".
+- No dramatic one-line closers after a paragraph ("Small things. Big difference.").
+- No run-ups before the point: "Here's the thing", "Let's be honest", "We have to say it".
+
+## 2. Natural rhythm
+- Not everything comes in threes. If a sentence lists three qualities, check whether two (or one, with an example) would be stronger.
+- Vary sentence openings. Not three sentences in a row starting with "You".
+- Mix short and long sentences, but don't chop text into fragments for effect.
+- No em-dashes (house rule).
+
+## 3. Plain words, real things
+- Avoid inflated or overused AI words: testament, tapestry, journey (unless literal), invaluable, unwavering, truly, beacon, delve, embark, foster, navigate, landscape, vibrant, seamless.
+- No inflated significance ("a pivotal role in shaping our future"). Name what the person actually did.
+- No trailing "-ing" add-ons that say nothing ("..., showcasing your dedication").
+- No vague praise that fits anyone ("your amazing energy", "everything you do"). Replace with a concrete situation.
+- No sales language ("game-changer", "next level", "world-class").
+
+## 4. Emojis with purpose
+- Emojis are welcome (5 to 10), but they sit next to words, they don't replace them, and not every sentence ends with one.
+
+## 5. No chatbot leftovers
+- The output is the message only. No "Here's a birthday message for Lina:", no "I hope this helps", no "Feel free to adjust".
+- Notes for the user (assumptions, GIF offer) go after the message, clearly separated, never inside it.
+
+## Quick test
+Read the message aloud. If a sentence sounds like it could be printed on a greeting card for anyone, rewrite it with something only this person's colleagues would recognise.

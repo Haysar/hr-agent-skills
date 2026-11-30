@@ -31,7 +31,7 @@ Go beyond the role.
 
 ### 4. A wish or inspirational moment
 - A tailored wish for the year ahead (growth, balance, adventure)
-- Optionally a short quote that connects to their qualities
+- Optionally a short quote that connects to their qualities. Use a real, attributed quote or none; don't invent wise-sounding sayings
 - Avoid clichés. Frame around growth and the journey ahead, never age milestones.
 
 ### 5. Closing: the send-off
@@ -59,7 +59,7 @@ The names, roles and details below are fictional.
 >
 > Your help-centre rewrite this spring cut repeat tickets noticeably, and the whole team felt it. You saw a problem nobody owned and simply fixed it.
 >
-> Beyond the queue, you're the one who remembers everyone's coffee order and starts the Friday playlist. Small things, big difference ✨
+> Beyond the queue, you're the one who remembers everyone's coffee order and starts the Friday playlist, and the office is noticeably quieter on the days you're out ✨
 >
 > Here's to a year with more of the conversations you love and fewer of the ones about passwords. Enjoy every minute of today! 🎂
 > [SENDER]

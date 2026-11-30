@@ -4,7 +4,7 @@ description: "Writes warm, specific, personalised birthday messages for colleagu
 license: MIT
 metadata:
   author: Andy Lein
-  version: "0.1"
+  version: "0.2"
 ---
 
 # Birthday Wishes
@@ -40,6 +40,8 @@ If the user wants to keep the setup for later, save it using `references/company
 ## Step 2: Write the message
 
 Follow the five-beat arc and the style guide in `references/message-style.md`: celebration opening, appreciation, character, a tailored wish, warm send-off. Target 150 to 250 words, 5 to 10 emojis.
+
+Then run the natural writing check in `references/natural-writing.md` on the draft and fix every hit before returning it. The message must sound like a colleague wrote it, not a chatbot.
 
 ## Step 3: Birthday GIF (optional)
 

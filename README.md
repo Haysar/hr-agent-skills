@@ -84,6 +84,10 @@ Want your interviewers to get better at structured, competency-based interviews?
 
 These skills support HR work. They don't replace human judgment, and they are not legal advice. Employment law differs by country and changes over time. Anything with legal weight, such as rejections, employment references or offers, must be checked and signed off by a responsible person at the employer, and by legal counsel where needed. Skills that touch legal documents label every output as a draft or an interpretation.
 
+## Credits
+
+- `birthday-wishes` includes a natural writing check adapted from [Humanizer](https://github.com/blader/humanizer) by blader (MIT License), which builds on Wikipedia's "Signs of AI writing" guide.
+
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).
