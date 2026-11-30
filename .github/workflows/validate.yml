@@ -1,0 +1,39 @@
+name: Validate skills
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Check skills (frontmatter, locales, house rules)
+        run: python3 scripts/validate.py
+
+      - name: Check that dist/ is up to date
+        run: |
+          python3 scripts/build-dist.py
+          if ! git diff --quiet -- dist; then
+            echo "::error::dist/ is out of date. Run 'python3 scripts/build-dist.py' and commit the result."
+            git diff --stat -- dist
+            exit 1
+          fi
+          if [ -n "$(git status --porcelain -- dist)" ]; then
+            echo "::error::dist/ has files that are not committed. Run 'python3 scripts/build-dist.py' and commit the result."
+            git status --short -- dist
+            exit 1
+          fi
+          echo "dist/ is up to date."

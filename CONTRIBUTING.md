@@ -14,6 +14,7 @@ Edit `shared/locales.md` and copy the change into each skill's `references/local
 - Keep `SKILL.md` under ~150 lines; move detail into `references/`
 - Use plain Markdown and no vendor-specific tool names, so the skill works in every assistant
 - Run `python3 scripts/build-dist.py` to refresh the single-file builds
+- Run `python3 scripts/validate.py` before you push. The same check runs automatically on every push and pull request
 - Show one example input and output in the pull request
 
 ## Principles
