@@ -1,0 +1,60 @@
+# Candidate Experience Skills
+
+Agent skills for recruiters, HR teams and candidates, built by a practitioner, not a prompt farm.
+
+Most HR skills on GitHub are generic, US-centric and written by developers. This collection is built by **Andy Lein**: 13+ years in tech recruiting, over a decade at Google, now Head of People & Culture and founder of [Lein – Candidate Experience](https://lein-candidateexperience.ch) in Switzerland.
+
+Every skill is **locale-aware**: it checks the country and language first and applies the right law, spelling and conventions (Switzerland, Germany, Austria, international).
+
+## Skills
+
+### For recruiters and HR
+
+| Skill | What it does | Status |
+|---|---|---|
+| [candidate-experience-audit](skills/candidate-experience-audit) | Scores your hiring process from the candidate's view, returns the top 3 fixes | ✅ v0.1 |
+| [candidate-communication](skills/candidate-communication) | Confirmations, invitations, rejections with real feedback, offers | ✅ v0.1 |
+| [job-ad-writer](skills/job-ad-writer) | Honest, inclusive, legally compliant job ads | ✅ v0.1 |
+| structured-interview-kit | Questions, scorecards and rubrics for structured interviews | 🔜 |
+| recruiting-privacy-check | GDPR / revDSG check for your application process | 🔜 |
+| [employment-reference](skills/employment-reference) | Decode and draft German, Swiss and Austrian employment references (Arbeitszeugnis), with built-in legal checklist | ✅ v0.1 |
+
+### For candidates
+
+| Skill | What it does | Status |
+|---|---|---|
+| resume-review | Reviews and tailors a resume against 10 best practices | 🔜 |
+| interview-prep | Behavioral and role-related interview preparation | 🔜 |
+| offer-negotiation | Understand and negotiate a job offer | 🔜 |
+| first-90-days | 30-60-90 day plan for a new role | 🔜 |
+
+## Works with any AI assistant
+
+The skills follow the open [Agent Skills](https://agentskills.io) standard (`SKILL.md`), so the same folder works in Claude, OpenAI Codex, GitHub Copilot, Gemini CLI, Cursor and many more. For chat tools that can't load skill folders, every skill also ships as a single file in [`dist/`](dist).
+
+| Where you work | How to install |
+|---|---|
+| Any agent with the skills CLI | `npx skills add Haysar/candidate-experience-skills` |
+| Claude Code | Copy a skill folder to `~/.claude/skills/`, or paste the GitHub link and ask it to install the skill |
+| Claude app | Zip the skill folder and upload it under Settings → Capabilities → Skills |
+| OpenAI Codex | Copy to `~/.codex/skills/` |
+| GitHub Copilot (VS Code) | Copy to `.github/skills/` in your repo or `~/.copilot/skills/` |
+| Gemini CLI | Copy to `~/.gemini/skills/` |
+| ChatGPT Custom GPT, Gemini Gem, Microsoft 365 Copilot agent | Upload `dist/<skill>.md` as knowledge, set instructions to: *Follow the skill in `<skill>.md` for every request.* |
+| Any other chatbot | Paste `dist/<skill>.md` at the start of the chat |
+
+## How the skills are built
+
+- One folder per skill, with a `SKILL.md` and optional `references/`
+- Each skill is self-contained and works on its own
+- Every skill starts with a locale check (`references/locales.md`, master copy in [`shared/`](shared/locales.md))
+- Plain Markdown only, no vendor-specific tools, so every assistant can follow them
+- Legal hints are hints, not legal advice. Skills that touch legal documents label every output as a draft or interpretation
+
+## Contributing
+
+Issues and pull requests are welcome, especially country profiles beyond DACH. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT. Use it, fork it, improve it. A mention is appreciated.
