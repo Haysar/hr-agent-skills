@@ -16,4 +16,5 @@ All notable changes to this collection. Versions per skill are in each `SKILL.md
 - Single-file builds in `dist/` for ChatGPT, Gemini, Microsoft 365 Copilot and other chat tools
 
 ### Changed
+- **Natural writing check** for `candidate-communication` (v0.3), `job-ad-writer` (v0.2), `internal-comms-expert` (v0.2) and `birthday-wishes`: every draft is checked for typical AI phrasing (staged contrasts, buzzwords, vague praise, chatbot leftovers) before it is returned. One shared file, `shared/natural-writing.md`, adapted from Humanizer by blader (MIT). New `scripts/sync-shared.sh` keeps all copies identical; the automatic validation checks it.
 - **candidate-communication v0.2:** every rejection now gets a real, specific reason at every stage, including CV screening. The skill always asks what is relevant in the profile and what is missing for the role, then writes a 1–2 sentence reason ("relevant + gap" pattern, English and German). New batch mode for screening rounds. New reference file `rejection-reasons.md`.

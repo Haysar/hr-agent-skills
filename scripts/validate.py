@@ -8,7 +8,8 @@ Runs on every push (see .github/workflows/validate.yml) and locally:
 Checks:
 1. Every skills/<name>/SKILL.md has valid frontmatter: name == folder name,
    name format, description present and <= 1024 characters.
-2. Every skill's references/locales.md is identical to shared/locales.md.
+2. Every skill's references/locales.md is identical to shared/locales.md, and
+   references/natural-writing.md matches shared/natural-writing.md where a skill uses it.
 3. No em-dashes in skill files (house rule for all user-facing drafts).
 """
 from pathlib import Path
@@ -20,6 +21,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
 SHARED_LOCALES = ROOT / "shared" / "locales.md"
+SHARED_WRITING = ROOT / "shared" / "natural-writing.md"
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 errors = []
@@ -30,6 +32,7 @@ def err(path, msg):
 
 
 shared = SHARED_LOCALES.read_text(encoding="utf-8")
+shared_writing = SHARED_WRITING.read_text(encoding="utf-8")
 
 for skill_dir in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
     skill_md = skill_dir / "SKILL.md"
@@ -61,9 +64,16 @@ for skill_dir in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
 
     locales = skill_dir / "references" / "locales.md"
     if not locales.exists():
-        err(skill_dir, "missing references/locales.md (run scripts/sync-locales.sh)")
+        err(skill_dir, "missing references/locales.md (run scripts/sync-shared.sh)")
     elif locales.read_text(encoding="utf-8") != shared:
-        err(locales, "differs from shared/locales.md (run scripts/sync-locales.sh)")
+        err(locales, "differs from shared/locales.md (run scripts/sync-shared.sh)")
+
+    writing = skill_dir / "references" / "natural-writing.md"
+    if "references/natural-writing.md" in text:
+        if not writing.exists():
+            err(skill_dir, "SKILL.md uses references/natural-writing.md but the file is missing (run scripts/sync-shared.sh)")
+        elif writing.read_text(encoding="utf-8") != shared_writing:
+            err(writing, "differs from shared/natural-writing.md (run scripts/sync-shared.sh)")
 
     for md in skill_dir.rglob("*.md"):
         for i, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):

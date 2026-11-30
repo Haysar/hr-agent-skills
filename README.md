@@ -68,6 +68,7 @@ The skills follow the open [Agent Skills](https://agentskills.io) standard (`SKI
 - One folder per skill, with a `SKILL.md` and optional `references/`
 - Each skill is self-contained and works on its own
 - Every skill starts with a locale check (`references/locales.md`, master copy in [`shared/`](shared/locales.md))
+- Skills that write for people run a natural writing check before returning text (`references/natural-writing.md`), so drafts don't sound like a chatbot
 - Instructions in plain Markdown with no vendor-specific tools, so every assistant can follow them
 - Some skills include optional helper scripts in `scripts/` (e.g. the birthday GIF). They run locally, need no internet, and every skill works without them
 - Legal hints are hints, not legal advice. Skills that touch legal documents label every output as a draft or interpretation
@@ -86,7 +87,7 @@ These skills support HR work. They don't replace human judgment, and they are no
 
 ## Credits
 
-- `birthday-wishes` includes a natural writing check adapted from [Humanizer](https://github.com/blader/humanizer) by blader (MIT License), which builds on Wikipedia's "Signs of AI writing" guide.
+- The natural writing check used by `candidate-communication`, `job-ad-writer`, `internal-comms-expert` and `birthday-wishes` ([`shared/natural-writing.md`](shared/natural-writing.md)) is adapted from [Humanizer](https://github.com/blader/humanizer) by blader (MIT License), which builds on Wikipedia's "Signs of AI writing" guide.
 
 ## Changelog
 

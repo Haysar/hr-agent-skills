@@ -4,7 +4,7 @@ description: "Drafts, reviews and stress-tests internal communications for any c
 license: MIT
 metadata:
   author: Andy Lein
-  version: "0.1"
+  version: "0.2"
 ---
 
 # Internal Comms Expert
@@ -78,6 +78,7 @@ Connect to vision and mission only where it is genuine. A rota change does not n
 - **Applicability.** If a message has contractual, benefit or legal implications, state explicitly who it applies to (e.g. employees, agency or EOR staff, contractors) and in which countries.
 - **No invented facts.** Dates, owners, numbers and decisions come from the user. Missing facts become placeholders like `[DATE]` or `[OWNER]`.
 - **No em-dashes** in drafts. Use commas, colons or a new sentence.
+- **Natural writing:** run the check in `references/natural-writing.md` on every draft and rewritten version before returning it. The required format elements of each format file stay.
 - Legal hints are hints, not legal advice. Anything with contractual weight should be checked by a responsible person and, where needed, legal counsel.
 
 ## Output

@@ -41,7 +41,7 @@ If the user wants to keep the setup for later, save it using `references/company
 
 Follow the five-beat arc and the style guide in `references/message-style.md`: celebration opening, appreciation, character, a tailored wish, warm send-off. Target 150 to 250 words, 5 to 10 emojis.
 
-Then run the natural writing check in `references/natural-writing.md` on the draft and fix every hit before returning it. The message must sound like a colleague wrote it, not a chatbot.
+Then run the natural writing check in `references/natural-writing.md` on the draft and fix every hit before returning it. The message must sound like a colleague wrote it, not a chatbot. Emojis (5 to 10) and an optional real quote are part of this format and stay.
 
 ## Step 3: Birthday GIF (optional)
 

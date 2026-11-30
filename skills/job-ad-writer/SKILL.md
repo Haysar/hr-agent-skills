@@ -4,7 +4,7 @@ description: "Writes or rewrites job ads that candidates actually want to read: 
 license: MIT
 metadata:
   author: Andy Lein
-  version: "0.1"
+  version: "0.2"
 ---
 
 # Job Ad Writer
@@ -56,6 +56,7 @@ Run through this list before returning:
 - [ ] No age-, gender- or origin-coded wording
 - [ ] Process and contact person stated
 - [ ] Readable on a phone (no wall of text)
+- [ ] Natural writing check passed (`references/natural-writing.md`): no buzzwords, no staged phrasing, nothing that fits any company
 
 ## Output
 

@@ -49,7 +49,7 @@ If the user wants to keep the setup for later, save it using `references/company
 
 Follow the five-beat arc and the style guide in `references/message-style.md`: celebration opening, appreciation, character, a tailored wish, warm send-off. Target 150 to 250 words, 5 to 10 emojis.
 
-Then run the natural writing check in `references/natural-writing.md` on the draft and fix every hit before returning it. The message must sound like a colleague wrote it, not a chatbot.
+Then run the natural writing check in `references/natural-writing.md` on the draft and fix every hit before returning it. The message must sound like a colleague wrote it, not a chatbot. Emojis (5 to 10) and an optional real quote are part of this format and stay.
 
 ## Step 3: Birthday GIF (optional)
 
@@ -275,36 +275,45 @@ The names, roles and details below are fictional.
 
 # references/natural-writing.md
 
-# Natural writing check
+# Natural writing check (shared reference)
 
-Run this check on every draft before returning it. A birthday message should read like a colleague wrote it, not like a template or a chatbot. Fix every hit, then re-read once.
+Run this check on every draft before returning it. Text written with this collection goes to candidates, employees and colleagues. It must read like a thoughtful person wrote it, not like a template or a chatbot. Fix every hit, then re-read once.
 
-Adapted for birthday messages from the "Humanizer" skill by blader (https://github.com/blader/humanizer, MIT License), which builds on Wikipedia's "Signs of AI writing" guide. Wording and selection are our own; some Humanizer rules are deliberately left out because emojis and an optional short quote are part of this format.
+This is the master copy. Every skill that uses it ships an identical copy in `references/natural-writing.md` (run `scripts/sync-shared.sh`).
+
+Adapted from the "Humanizer" skill by blader (https://github.com/blader/humanizer, MIT License), which builds on Wikipedia's "Signs of AI writing" guide. Selection and wording are our own and tuned to HR and recruiting texts.
+
+**Format first:** if the skill's own format or style guide asks for something listed here (e.g. emojis in a birthday message, a fixed heading structure in a status report, a legally required phrase), the skill's format wins. This check removes AI habits, not required elements.
 
 ## 1. Say it, don't stage it
-- No contrast framing: "It's not just X, it's Y", "That's not luck, that's craft", "More than a colleague, a friend".
+- No contrast framing: "It's not just X, it's Y", "This isn't a job, it's a mission", "That's not luck, that's craft".
 - No dramatic one-line closers after a paragraph ("Small things. Big difference.").
-- No run-ups before the point: "Here's the thing", "Let's be honest", "We have to say it".
+- No run-ups before the point: "Here's the thing", "Let's be honest", "The truth is".
+- No made-up wise sayings. Use a real, attributed quote or none.
 
 ## 2. Natural rhythm
-- Not everything comes in threes. If a sentence lists three qualities, check whether two (or one, with an example) would be stronger.
-- Vary sentence openings. Not three sentences in a row starting with "You".
+- Not everything comes in threes. If a sentence lists three items, check whether two, or one with an example, would be stronger.
+- Vary sentence openings. Not three sentences in a row starting with the same word ("You", "We", "Our").
 - Mix short and long sentences, but don't chop text into fragments for effect.
+- Prefer active voice: "we decided", not "a decision was made".
 - No em-dashes (house rule).
 
 ## 3. Plain words, real things
-- Avoid inflated or overused AI words: testament, tapestry, journey (unless literal), invaluable, unwavering, truly, beacon, delve, embark, foster, navigate, landscape, vibrant, seamless.
-- No inflated significance ("a pivotal role in shaping our future"). Name what the person actually did.
-- No trailing "-ing" add-ons that say nothing ("..., showcasing your dedication").
-- No vague praise that fits anyone ("your amazing energy", "everything you do"). Replace with a concrete situation.
-- No sales language ("game-changer", "next level", "world-class").
+- Avoid inflated or overused AI words: testament, tapestry, journey (unless literal), invaluable, unwavering, truly, beacon, delve, embark, foster, navigate, landscape, vibrant, seamless, robust, leverage, synergy, cutting-edge, dynamic.
+- No inflated significance ("a pivotal moment for our organisation"). Say what actually changes and for whom.
+- No trailing "-ing" add-ons that say nothing ("..., ensuring a seamless experience", "..., showcasing our commitment").
+- No vague claims that fit any company or any person ("our amazing culture", "your impressive profile"). Replace them with something concrete.
+- No sales language ("game-changer", "next level", "world-class", "exciting opportunity").
+- No unnamed authorities ("experts agree", "studies show") unless a source is named.
 
-## 4. Emojis with purpose
-- Emojis are welcome (5 to 10), but they sit next to words, they don't replace them, and not every sentence ends with one.
+## 4. Formatting with purpose
+- Bold, headings and emojis only where the format calls for them, never as decoration.
+- Emojis, where the format allows them, sit next to words. They don't replace words, and not every sentence ends with one.
 
 ## 5. No chatbot leftovers
-- The output is the message only. No "Here's a birthday message for Lina:", no "I hope this helps", no "Feel free to adjust".
-- Notes for the user (assumptions, GIF offer) go after the message, clearly separated, never inside it.
+- The output is the text itself. No "Here's a draft for...", no "I hope this helps", no "Feel free to adjust" inside the text.
+- Notes for the user (assumptions, placeholders, open questions) go after the text, clearly separated.
+- Don't explain to the reader what they already know before getting to the point.
 
 ## Quick test
-Read the message aloud. If a sentence sounds like it could be printed on a greeting card for anyone, rewrite it with something only this person's colleagues would recognise.
+Read the text aloud. If a sentence could appear unchanged in any other company's message, rewrite it with something specific to this situation.

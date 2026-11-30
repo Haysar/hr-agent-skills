@@ -4,7 +4,7 @@ description: "Writes candidate-facing messages for every stage of the hiring pro
 license: MIT
 metadata:
   author: Andy Lein
-  version: "0.2"
+  version: "0.3"
 ---
 
 # Candidate Communication
@@ -53,6 +53,7 @@ Principles:
 - **Respect effort proportionally.** The further the candidate got, the more personal the message. After a final round, recommend a phone call and provide a short call script plus the follow-up email.
 - **One clear next step** at the end.
 - No em-dashes. No corporate filler ("we regret to inform you", "after careful consideration" as an opener).
+- Before returning, run the natural writing check in `references/natural-writing.md` and fix every hit.
 - Format details for scheduling messages: put **dates** and **interviewer names** in bold, interview names in *italics* (e.g. *Role Related Knowledge Interview*).
 
 ## Step 3: Legal safety check (rejections)
