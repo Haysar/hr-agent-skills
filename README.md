@@ -29,6 +29,16 @@ Every skill is **locale-aware**: it checks the country and language first and ap
 | [okr-kr-crafting](skills/okr-kr-crafting) | Turns retro outcomes into Key Results in a problem-solution format with verifiable Definitions of Done | ✅ v0.1 |
 | [birthday-wishes](skills/birthday-wishes) | Personal, specific birthday messages for colleagues, never mentioning age, with an optional animated GIF | ✅ v0.1 |
 
+### Tool-specific skills
+
+Skills built for one HR system, for teams that use it. Common in the DACH region.
+
+| Skill | What it does | Status |
+|---|---|---|
+| [personio-document-template](skills/personio-document-template) | Turns Word documents into Personio document templates (placeholders, gender variables, text blocks, e-signature fields), builds new ones and repairs templates that fail on upload. Includes local validation scripts | ✅ v0.1 |
+
+Personio is a trademark of its owner. This collection is not affiliated with or endorsed by Personio.
+
 ### For candidates
 
 | Skill | What it does | Status |
