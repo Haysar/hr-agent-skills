@@ -1,0 +1,43 @@
+name: Something's wrong
+description: A skill gave a wrong, outdated or unsafe result
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please don't paste real personal data (names, CVs, references). Anonymize first."
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - candidate-experience-audit
+        - candidate-communication
+        - job-ad-writer
+        - employment-reference
+        - Other / several
+    validations:
+      required: true
+  - type: input
+    id: assistant
+    attributes:
+      label: Which AI assistant and how installed?
+      placeholder: e.g. Claude Code, ChatGPT Custom GPT with dist file, Gemini CLI
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country / language of the case
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what should have happened?
+    validations:
+      required: true
+  - type: dropdown
+    id: legal
+    attributes:
+      label: Is this about legal content (wording, law, data protection)?
+      options:
+        - "No"
+        - "Yes"

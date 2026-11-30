@@ -1,4 +1,10 @@
+![HR Agent Skills by Andy Lein](assets/social-preview.png)
+
 # HR Agent Skills by Andy Lein
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-265b8b.svg)](LICENSE)
+[![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-3175b3.svg)](https://agentskills.io)
+[![Locales](https://img.shields.io/badge/locales-CH%20%7C%20DE%20%7C%20AT%20%7C%20EN-4a8fcd.svg)](shared/locales.md)
 
 Agent skills for recruiters, HR teams and candidates, built with a candidate experience lens. By a practitioner, not a prompt farm.
 
@@ -54,6 +60,18 @@ The skills follow the open [Agent Skills](https://agentskills.io) standard (`SKI
 ## Contributing
 
 Issues and pull requests are welcome, especially country profiles beyond DACH. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Disclaimer
+
+These skills support HR work. They don't replace human judgment, and they are not legal advice. Employment law differs by country and changes over time. Anything with legal weight, such as rejections, employment references or offers, must be checked and signed off by a responsible person at the employer, and by legal counsel where needed. Skills that touch legal documents label every output as a draft or an interpretation.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Contact
+
+Andy Lein, [Lein – Candidate Experience](https://lein-candidateexperience.ch/en), Switzerland. Questions, ideas or a skill you'd like to see: [open an issue](https://github.com/Haysar/hr-agent-skills/issues/new/choose).
 
 ## License
 
