@@ -14,6 +14,7 @@ body:
         - candidate-communication
         - job-ad-writer
         - employment-reference
+        - internal-comms-expert
         - Other / several
     validations:
       required: true
