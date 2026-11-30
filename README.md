@@ -1,6 +1,6 @@
-# Candidate Experience Skills
+# HR Agent Skills by Andy Lein
 
-Agent skills for recruiters, HR teams and candidates, built by a practitioner, not a prompt farm.
+Agent skills for recruiters, HR teams and candidates, built with a candidate experience lens. By a practitioner, not a prompt farm.
 
 Most HR skills on GitHub are generic, US-centric and written by developers. This collection is built by **Andy Lein**: 13+ years in tech recruiting, over a decade at Google, now Head of People & Culture and founder of [Lein – Candidate Experience](https://lein-candidateexperience.ch) in Switzerland.
 
@@ -34,7 +34,7 @@ The skills follow the open [Agent Skills](https://agentskills.io) standard (`SKI
 
 | Where you work | How to install |
 |---|---|
-| Any agent with the skills CLI | `npx skills add Haysar/candidate-experience-skills` |
+| Any agent with the skills CLI | `npx skills add Haysar/hr-agent-skills` |
 | Claude Code | Copy a skill folder to `~/.claude/skills/`, or paste the GitHub link and ask it to install the skill |
 | Claude app | Zip the skill folder and upload it under Settings → Capabilities → Skills |
 | OpenAI Codex | Copy to `~/.codex/skills/` |
