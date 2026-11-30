@@ -15,6 +15,9 @@ body:
         - job-ad-writer
         - employment-reference
         - internal-comms-expert
+        - interviewer-coach
+        - okr-kr-crafting
+        - birthday-wishes
         - Other / several
     validations:
       required: true

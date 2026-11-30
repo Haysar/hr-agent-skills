@@ -49,6 +49,12 @@ def main():
             "> Note: files referenced as `references/<file>.md` are included "
             "at the end of this document under the same name.\n\n"
         )
+        if (skill_dir / "scripts").is_dir():
+            parts.append(
+                f"> Note: this skill has optional helper scripts that are not included in this file. "
+                f"They are in the repository folder `skills/{name}/scripts/`. "
+                f"Without them, follow the manual fallback described in the skill.\n\n"
+            )
         parts.append(body.strip() + "\n")
         refs = sorted((skill_dir / "references").glob("*.md"))
         for ref in refs:

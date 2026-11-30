@@ -25,6 +25,9 @@ Every skill is **locale-aware**: it checks the country and language first and ap
 | recruiting-privacy-check | GDPR / revDSG check for your application process | 🔜 |
 | [employment-reference](skills/employment-reference) | Decode and draft German, Swiss and Austrian employment references (Arbeitszeugnis), with built-in legal checklist | ✅ v0.1 |
 | [internal-comms-expert](skills/internal-comms-expert) | Drafts and stress-tests internal comms against 9 employee personas and your own company values (asks for values, vision and mission on first use) | ✅ v0.1 |
+| [interviewer-coach](skills/interviewer-coach) | Reviews interview transcripts and writes a developmental coaching report for the interviewer (STAR, depth follow-up, competency-based questions) | ✅ v0.1 |
+| [okr-kr-crafting](skills/okr-kr-crafting) | Turns retro outcomes into Key Results in a problem-solution format with verifiable Definitions of Done | ✅ v0.1 |
+| [birthday-wishes](skills/birthday-wishes) | Personal, specific birthday messages for colleagues, never mentioning age, with an optional animated GIF | ✅ v0.1 |
 
 ### For candidates
 
@@ -55,12 +58,17 @@ The skills follow the open [Agent Skills](https://agentskills.io) standard (`SKI
 - One folder per skill, with a `SKILL.md` and optional `references/`
 - Each skill is self-contained and works on its own
 - Every skill starts with a locale check (`references/locales.md`, master copy in [`shared/`](shared/locales.md))
-- Plain Markdown only, no vendor-specific tools, so every assistant can follow them
+- Instructions in plain Markdown with no vendor-specific tools, so every assistant can follow them
+- Some skills include optional helper scripts in `scripts/` (e.g. the birthday GIF). They run locally, need no internet, and every skill works without them
 - Legal hints are hints, not legal advice. Skills that touch legal documents label every output as a draft or interpretation
 
 ## Contributing
 
 Issues and pull requests are welcome, especially country profiles beyond DACH. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Training
+
+Want your interviewers to get better at structured, competency-based interviews? The `interviewer-coach` skill is a good start. For hands-on training, see Andy's courses at [lein-candidateexperience.ch](https://lein-candidateexperience.ch/en/kurse).
 
 ## Disclaimer
 
